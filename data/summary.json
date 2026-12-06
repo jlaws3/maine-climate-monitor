@@ -1,128 +1,128 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "baseline": "1961-1990",
-  "baseline_method": "Mean of 11-29 daily temperatures for 1961-1990",
+  "baseline_method": "Mean of 11-30 daily temperatures for 1961-1990",
   "source": "Copernicus ERA5-Land daily statistics",
   "measurement": "Daily mean 2m temperature",
   "units": "Fahrenheit",
   "county_statistics": {
     "23009": {
-      "anomaly_f": 5.92,
-      "temperature_f": 39.59,
-      "normal_f": 33.67,
+      "anomaly_f": 13.02,
+      "temperature_f": 44.73,
+      "normal_f": 31.71,
       "grid_points": 65,
       "area_km2": 4199.52
     },
     "23029": {
-      "anomaly_f": 6.32,
-      "temperature_f": 39.29,
-      "normal_f": 32.97,
+      "anomaly_f": 12.7,
+      "temperature_f": 43.66,
+      "normal_f": 30.95,
       "grid_points": 102,
       "area_km2": 6977.14
     },
     "23007": {
-      "anomaly_f": 8.82,
-      "temperature_f": 35.31,
-      "normal_f": 26.49,
+      "anomaly_f": 13.47,
+      "temperature_f": 37.92,
+      "normal_f": 24.45,
       "grid_points": 78,
       "area_km2": 4584.11
     },
     "23015": {
-      "anomaly_f": 6.81,
-      "temperature_f": 42.34,
-      "normal_f": 35.52,
+      "anomaly_f": 13.66,
+      "temperature_f": 47.14,
+      "normal_f": 33.48,
       "grid_points": 23,
       "area_km2": 1220.14
     },
     "23021": {
-      "anomaly_f": 8.25,
-      "temperature_f": 35.06,
-      "normal_f": 26.81,
+      "anomaly_f": 13.49,
+      "temperature_f": 38.57,
+      "normal_f": 25.09,
       "grid_points": 164,
       "area_km2": 11332.16
     },
     "23023": {
-      "anomaly_f": 7.19,
-      "temperature_f": 42.74,
-      "normal_f": 35.56,
+      "anomaly_f": 13.67,
+      "temperature_f": 47.33,
+      "normal_f": 33.66,
       "grid_points": 16,
       "area_km2": 712.5
     },
     "23031": {
-      "anomaly_f": 7.86,
-      "temperature_f": 43.83,
-      "normal_f": 35.98,
+      "anomaly_f": 12.81,
+      "temperature_f": 46.53,
+      "normal_f": 33.72,
       "grid_points": 41,
       "area_km2": 2660.15
     },
     "23011": {
-      "anomaly_f": 7.72,
-      "temperature_f": 39.92,
-      "normal_f": 32.2,
+      "anomaly_f": 13.52,
+      "temperature_f": 44.33,
+      "normal_f": 30.81,
       "grid_points": 40,
       "area_km2": 2351.94
     },
     "23017": {
-      "anomaly_f": 8.59,
-      "temperature_f": 37.02,
-      "normal_f": 28.43,
+      "anomaly_f": 12.67,
+      "temperature_f": 39.22,
+      "normal_f": 26.55,
       "grid_points": 92,
       "area_km2": 5649.0
     },
     "23001": {
-      "anomaly_f": 8.13,
-      "temperature_f": 40.69,
-      "normal_f": 32.57,
+      "anomaly_f": 13.52,
+      "temperature_f": 44.68,
+      "normal_f": 31.16,
       "grid_points": 28,
       "area_km2": 1254.67
     },
     "23003": {
-      "anomaly_f": 8.28,
-      "temperature_f": 34.24,
-      "normal_f": 25.96,
+      "anomaly_f": 13.22,
+      "temperature_f": 37.29,
+      "normal_f": 24.07,
       "grid_points": 242,
       "area_km2": 17759.48
     },
     "23005": {
-      "anomaly_f": 7.8,
-      "temperature_f": 42.78,
-      "normal_f": 34.98,
+      "anomaly_f": 13.08,
+      "temperature_f": 46.22,
+      "normal_f": 33.14,
       "grid_points": 41,
       "area_km2": 2268.1
     },
     "23013": {
-      "anomaly_f": 6.37,
-      "temperature_f": 41.94,
-      "normal_f": 35.57,
+      "anomaly_f": 13.61,
+      "temperature_f": 47.03,
+      "normal_f": 33.43,
       "grid_points": 16,
       "area_km2": 807.52
     },
     "23019": {
-      "anomaly_f": 7.7,
-      "temperature_f": 37.34,
-      "normal_f": 29.64,
+      "anomaly_f": 12.95,
+      "temperature_f": 41.12,
+      "normal_f": 28.16,
       "grid_points": 144,
       "area_km2": 9201.86
     },
     "23025": {
-      "anomaly_f": 8.43,
-      "temperature_f": 34.98,
-      "normal_f": 26.56,
+      "anomaly_f": 13.88,
+      "temperature_f": 38.75,
+      "normal_f": 24.88,
       "grid_points": 162,
       "area_km2": 10656.4
     },
     "23027": {
-      "anomaly_f": 6.56,
-      "temperature_f": 39.54,
-      "normal_f": 32.98,
+      "anomaly_f": 13.67,
+      "temperature_f": 44.93,
+      "normal_f": 31.26,
       "grid_points": 34,
       "area_km2": 1763.27
     }
   },
   "state_statistics": {
-    "anomaly_f": 7.87,
-    "temperature_f": 36.9,
-    "normal_f": 29.03,
+    "anomaly_f": 13.25,
+    "temperature_f": 40.48,
+    "normal_f": 27.22,
     "grid_points": 1027,
     "area_km2": 83397.95
   },
