@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-06",
+  "baseline": "1961-1990",
+  "baseline_method": "Mean of 12-06 daily temperatures for 1961-1990",
+  "source": "Copernicus ERA5-Land daily statistics",
+  "measurement": "Daily mean 2m temperature",
+  "units": "Fahrenheit",
+  "county_statistics": {
+    "23009": {
+      "anomaly_f": 3.18,
+      "temperature_f": 32.6,
+      "normal_f": 29.41,
+      "grid_points": 65,
+      "area_km2": 4199.52
+    },
+    "23029": {
+      "anomaly_f": 3.06,
+      "temperature_f": 31.66,
+      "normal_f": 28.6,
+      "grid_points": 102,
+      "area_km2": 6977.14
+    },
+    "23007": {
+      "anomaly_f": 8.19,
+      "temperature_f": 29.22,
+      "normal_f": 21.03,
+      "grid_points": 78,
+      "area_km2": 4584.11
+    },
+    "23015": {
+      "anomaly_f": 3.45,
+      "temperature_f": 34.63,
+      "normal_f": 31.18,
+      "grid_points": 23,
+      "area_km2": 1220.14
+    },
+    "23021": {
+      "anomaly_f": 6.5,
+      "temperature_f": 28.45,
+      "normal_f": 21.95,
+      "grid_points": 164,
+      "area_km2": 11332.16
+    },
+    "23023": {
+      "anomaly_f": 3.71,
+      "temperature_f": 34.96,
+      "normal_f": 31.25,
+      "grid_points": 16,
+      "area_km2": 712.5
+    },
+    "23031": {
+      "anomaly_f": 4.35,
+      "temperature_f": 35.77,
+      "normal_f": 31.42,
+      "grid_points": 41,
+      "area_km2": 2660.15
+    },
+    "23011": {
+      "anomaly_f": 5.64,
+      "temperature_f": 33.15,
+      "normal_f": 27.51,
+      "grid_points": 40,
+      "area_km2": 2351.94
+    },
+    "23017": {
+      "anomaly_f": 7.46,
+      "temperature_f": 30.57,
+      "normal_f": 23.12,
+      "grid_points": 92,
+      "area_km2": 5649.0
+    },
+    "23001": {
+      "anomaly_f": 5.58,
+      "temperature_f": 33.55,
+      "normal_f": 27.96,
+      "grid_points": 28,
+      "area_km2": 1254.67
+    },
+    "23003": {
+      "anomaly_f": 4.96,
+      "temperature_f": 26.13,
+      "normal_f": 21.17,
+      "grid_points": 242,
+      "area_km2": 17759.48
+    },
+    "23005": {
+      "anomaly_f": 4.28,
+      "temperature_f": 34.91,
+      "normal_f": 30.63,
+      "grid_points": 41,
+      "area_km2": 2268.1
+    },
+    "23013": {
+      "anomaly_f": 3.17,
+      "temperature_f": 34.49,
+      "normal_f": 31.31,
+      "grid_points": 16,
+      "area_km2": 807.52
+    },
+    "23019": {
+      "anomaly_f": 5.46,
+      "temperature_f": 30.38,
+      "normal_f": 24.92,
+      "grid_points": 144,
+      "area_km2": 9201.86
+    },
+    "23025": {
+      "anomaly_f": 7.29,
+      "temperature_f": 28.86,
+      "normal_f": 21.57,
+      "grid_points": 162,
+      "area_km2": 10656.4
+    },
+    "23027": {
+      "anomaly_f": 4.28,
+      "temperature_f": 32.89,
+      "normal_f": 28.61,
+      "grid_points": 34,
+      "area_km2": 1763.27
+    }
+  },
+  "state_statistics": {
+    "anomaly_f": 5.55,
+    "temperature_f": 29.8,
+    "normal_f": 24.25,
+    "grid_points": 1027,
+    "area_km2": 83397.95
+  },
+  "grid_cell_count": 1027,
+  "weighting": "Geodesic land-area overlap of ERA5-Land grid cells with Maine county polygons",
+  "methodology_note": "Grid values are weighted by their land-area overlap with each county. Interpolation is for visualization only. ERA5-Land is reanalysis data."
+}
